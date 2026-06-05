@@ -1,0 +1,21 @@
+export const timeline = [
+  { year: "1935", chapter: "Family", title: "Born in Ilesha", body: "Born February 17, 1935 into the Ajagbusi-Ekun Royal Dynasty, Iloko-Ijesa, to Oba Samuel Oyerinde Olashore and Madam Lydia Bolatito Olashore." },
+  { year: "1943", chapter: "Education", title: "St. Matthew's School, Ijebu-Ijesa", body: "Began formal education under the care of his paternal grandmother." },
+  { year: "1948", chapter: "Education", title: "St. Peter's School, Minna", body: "Joined his father in Minna and continued primary education." },
+  { year: "1950", chapter: "Education", title: "Holy Trinity School, Kano", body: "Completed primary education in Kano." },
+  { year: "1951", chapter: "Education", title: "Offa Grammar School", body: "Five formative years under Principal Pa J. A. Osanyin." },
+  { year: "1959", chapter: "Education", title: "Kumasi College of Technology, Ghana", body: "Federal Government scholarship in Secretaryship & Administration." },
+  { year: "1961", chapter: "Education", title: "Leeds College of Commerce, UK", body: "Studied accounting; won the Commonwealth Essay Competition in 1962." },
+  { year: "1964", chapter: "Professional", title: "British Petroleum", body: "Returned to Nigeria as Divisional Accountant, North." },
+  { year: "1967", chapter: "Professional", title: "Central Bank of Nigeria", body: "Rose through the ranks to Director of Banking Supervision by 1974." },
+  { year: "1980", chapter: "Professional", title: "Managing Director, IBWA / Afribank", body: "Transformed the bank during a pivotal four years." },
+  { year: "1984", chapter: "Professional", title: "Managing Director, First Bank of Nigeria", body: "Restructured the bank, doubled its assets and modernised operations." },
+  { year: "1987", chapter: "Honours", title: "Nigeria's First Banker of the Year", body: "Recognised for transformative leadership in banking." },
+  { year: "1987", chapter: "Entrepreneur", title: "Founded Lead Consult Limited", body: "Financial services and real estate." },
+  { year: "1992", chapter: "Entrepreneur", title: "Olashore International School", body: "Established a world-class boarding school in Iloko-Ijesa." },
+  { year: "1993", chapter: "Public Service", title: "Secretary, Federal Ministry of Finance", body: "Served on the Transition Council under General Babangida." },
+  { year: "1997", chapter: "Royalty", title: "Crowned 19th Oba of Iloko-Ijesa", body: "Ascended the throne on 28 February 1997." },
+  { year: "2002", chapter: "Honours", title: "Commander of the Order of the Niger (CON)", body: "Conferred by President Olusegun Obasanjo." },
+  { year: "2008", chapter: "Public Service", title: "Chairman, Standard Chartered Bank Nigeria", body: "Served until 2012; also Chancellor of Joseph Ayo Babalola University." },
+  { year: "2012", chapter: "Legacy", title: "Joined his ancestors", body: "Passed on 2 June 2012, aged 77 — leaving an enduring legacy of service." }
+];
